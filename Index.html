@@ -84,16 +84,67 @@
   50% { transform: translateY(-10px); }
   100% { transform: translateY(0); }
 }
+
+
+    .floating {
+  position: absolute;
+  font-size: 26px;
+  opacity: 0.8;
+  animation: floatUp 6s linear infinite;
+}
+
+.floating-1 { left: 10%; animation-delay: 0s; }
+.floating-2 { left: 30%; animation-delay: 2s; }
+.floating-3 { left: 60%; animation-delay: 4s; }
+.floating-4 { left: 80%; animation-delay: 1s; }
+
+@keyframes floatUp {
+  0% {
+    bottom: -40px;
+    opacity: 0;
+  }
+  20% {
+    opacity: 1;
+  }
+  100% {
+    bottom: 110%;
+    opacity: 0;
+  }
+}
+
+/* Button pulse animation */
+button {
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+  100% { transform: scale(1); }
+}
+
+/* Soft background movement */
+body {
+  background-size: 200% 200%;
+  animation: bgMove 8s ease infinite;
+}
+
+@keyframes bgMove {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
     
   </style>
 </head>
 
 <body>
 
-  <!-- Cat Stickers -->
-  <img src="https://i.imgur.com/6o5VZ5K.png" class="cat cat-left" alt="Cute cat">
-  <img src="https://i.imgur.com/0XKzn7F.png" class="cat cat-right" alt="Cute cat">
-
+  <!-- Animated decorations -->
+<div class="floating floating-1">💖</div>
+<div class="floating floating-2">✨</div>
+<div class="floating floating-3">🎈</div>
+<div class="floating floating-4">🌸</div>
   <div class="card">
     <h1>Happy Birthday 🎂</h1>
     <h2>Dear <span id="name">Her Name</span></h2>
